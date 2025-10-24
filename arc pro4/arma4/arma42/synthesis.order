@@ -1,0 +1,14 @@
+i<>.\src\tb_regfile.vhd
+i<>.\src\arma_pkg.vhd
+i<>.\src\regfile8x8.vhd
+i<>.\src\tb_alu.vhd
+i<>.\src\alu.vhd
+i<>.\src\tb_mem_pc.vhd
+i<>.\src\pc.vhd
+i<>.\src\memory.vhd
+i<>.\src\control.vhd
+i<>.\src\cpu_top.vhd
+i<>.\src\tb_cpu.vhd
+i<>.\src\ tb_cpu_probe.vhd
+i<>.\src\flags_reg.vhd
+i<>.\src\tb_alu_all.vhd

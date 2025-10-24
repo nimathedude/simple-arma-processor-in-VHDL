@@ -1,0 +1,29 @@
+$version
+Export to VCD from ASDB format v2.0.939
+$end
+
+$date
+Wed Aug 27 23:31:28 2025
+$end
+
+$timescale
+	1 ps
+$end
+
+$scope module tb_cpu_probe $end
+$scope module UUT $end
+$var wire 1 ! flags_we $end
+$upscope $end
+$upscope $end
+
+$enddefinitions $end
+
+#0
+$dumpvars
+1!
+$end
+#85000
+0!
+#165000
+1!
+#320000

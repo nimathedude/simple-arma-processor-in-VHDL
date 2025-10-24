@@ -1,0 +1,34 @@
+-------------------------------------------------------------------------------
+--
+-- Title      : Design Flow Manager settings and simulation libraries
+-- Active-HDL : 13.0.375.8320
+-- Workspace  : arma4
+-- Design     : arma42
+-- Author     : Novin-Pc
+-- Company    : gu
+-- Date       : 2025-08-26 11:46:11
+--
+-------------------------------------------------------------------------------
+1. Design Flow Manager Settings
+-----------------------------
+Language           | VHDL
+Flow Type          | HDL
+C Synthesis        | <none>  
+HDL Synthesis      | <none>  
+Physical Synthesis | <none>  
+Implementation     | <none>  
+Family Name        | 
+-----------------------------
+
+2. Working Library: arma42
+Active-HDL 13.0.375.8320 2025-08-26 11:43:32
+
+Elaboration top modules:
+
+
+----------------------------------------------------------------------------------
+Library                 | Comment
+----------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
+
+

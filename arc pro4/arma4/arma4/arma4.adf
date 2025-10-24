@@ -1,0 +1,60 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=4
+Current Config=compile
+[Configurations]
+compile=arma4
+[Library]
+arma4=.\arma4\arma4.lib
+[$LibMap$]
+arma4=.
+Active_lib=
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+REFRESH_FLOW=1
+FLOWTOOLS=ONLY_IMPL
+ON_SERVERFARM_SYNTH=0
+ON_SERVERFARM_IMPL=0
+ON_SERVERFARM_SIM=0
+fileopenfolder=C:\Users\MehrSystem\Downloads
+[IMPLEMENTATION]
+UCF=
+[folders]
+name0=ALINT-PRO Workspaces
+directory0=D:\uni\4\arc pro4\arma4\arma4\
+extension0=alintws
+name1=Coverage Databases
+directory1=D:\uni\4\arc pro4\arma4\arma4\
+extension1=acdb
+name2=Dll Libraries
+directory2=D:\uni\4\arc pro4\arma4\arma4\
+extension2=dll
+name3=Event Lists
+directory3=D:\uni\4\arc pro4\arma4\arma4\
+extension3=lst
+name4=HTML Files
+directory4=D:\uni\4\arc pro4\arma4\arma4\
+extension4=htm;html
+name5=Log Files
+directory5=D:\uni\4\arc pro4\arma4\arma4\
+extension5=log;htm;xml;txt
+name6=Matlab/Simulink Files
+directory6=D:\uni\4\arc pro4\arma4\
+extension6=m;mdl;slx
+name7=Memory Files
+directory7=D:\uni\4\arc pro4\arma4\arma4\
+extension7=mem;mif;hex
+name8=PDF Files
+directory8=D:\uni\4\arc pro4\arma4\arma4\
+extension8=pdf
+name9=Profiler Databases
+directory9=D:\uni\4\arc pro4\arma4\arma4\
+extension9=tbp
+name10=Script Files
+directory10=D:\uni\4\arc pro4\arma4\arma4\
+extension10=do;tcl;pl
+name11=Waveform Files
+directory11=D:\uni\4\arc pro4\arma4\arma4\
+extension11=asdb;awc;asdbc;asdbe

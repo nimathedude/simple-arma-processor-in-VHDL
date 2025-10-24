@@ -1,0 +1,36 @@
+-------------------------------------------------------------------------------
+--
+-- Title      : List of local and global libraries visible in Library Manager
+-- Active-HDL : 13.0.375.8320
+-- Workspace  : arma4
+-- Design     : arma42
+-- Author     : Novin-Pc
+-- Company    : gu
+-- Date       : 2025-08-26 11:46:11
+--
+-------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Library            | Mode  | Vendor   | Version                                        | Path                                                | Comment
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+aldec              | RO    | ALDEC    | Aldec Active-HDL                               | C:/Aldec/Active-HDL-13-x64/vlib/aldec               | VHDL PROCEDURES FOR CALLING ASDB, MATLAB, SIGNAL AGENT TASKS FROM THE VHDL CODE, RANDOM PACKAGE
+exemplar           | RO    | Mentor   | Mentor Graphics Precision RTL Synthesis 2017.1 | C:/Aldec/Active-HDL-13-x64/vlib/exemplar            | EXEMPLAR VHDL library
+uvm_1_2            | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/uvm-1.2/lib         | UVM 1.2 Library
+uvvm_vvc_framework | RO    | No Data  | Bitvis AS                                      | C:/Aldec/Active-HDL-13-x64/vlib/uvvm_vvc_framework  | UVVM 2021.05.26 VVC Framework Utility Library
+uvm                | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/uvm-1800.2-2017/lib | UVM 1800.2-2017 Library
+uvm_1800_2_2020    | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/uvm-1800.2-2020/lib | UVM 1800.2-2020 Library
+vital2000          | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/ieee                | Standard IEEE packages library
+uvm_1_1d           | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/uvm-1.1d/lib        | UVM 1.1d Library
+vl                 | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/vl                  | Standard Verilog library
+std                | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/std                 | Standard VHDL library
+arma4              | RW    | No Data  | No Data                                        | E:/nima/arc pro4/arma4/arma4/arma4                  | No Data
+osvvm              | RO    | No Data  | SynthWorks                                     | C:/Aldec/Active-HDL-13-x64/vlib/osvvm               | OSVVM 2021.09 Library
+uvm_1800_2_2017    | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/uvm-1800.2-2017/lib | UVM 1800.2-2017 Library
+synopsys           | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/synopsys            | Library containing packages with useful functions for std_logic types objects
+ieee               | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/ieee                | Standard IEEE packages library
+ieee_proposed      | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/ieee_proposed       | VHDL '93 compatible version of the proposed packages for the IEEE 1076-2008 standard
+arma42             | RW    | No Data  | No Data                                        | E:/nima/arc pro4/arma4/arma42/arma42                | No Data
+uvvm_util          | RO    | No Data  | Bitvis AS                                      | C:/Aldec/Active-HDL-13-x64/vlib/uvvm_util           | UVVM 2021.05.26 VHDL Library
+assertions         | RO    | No Data  | No Data                                        | C:/Aldec/Active-HDL-13-x64/vlib/assertions          | No Data
+synplify           | RO    | Synopsys | Synopsys FPGA Products N-2017.09               | C:/Aldec/Active-HDL-13-x64/vlib/synplify            | SYNPLIFY VHDL library
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+

@@ -1,0 +1,6 @@
+tb_cpu ENTITY
+tb_regfile ENTITY
+tb_mem_pc ENTITY
+tb_alu ENTITY
+tb_alu_all ENTITY
+tb_cpu_probe ENTITY

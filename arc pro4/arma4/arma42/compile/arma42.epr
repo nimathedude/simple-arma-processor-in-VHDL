@@ -1,0 +1,15 @@
+"E:/nima/arc pro4/arma4/arma42/src/arma_pkg.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/alu.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/flags_reg.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/regfile8x8.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/memory.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/pc.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/control.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/cpu_top.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/tb_alu.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/tb_cpu.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/tb_regfile.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/tb_mem_pc.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/ tb_cpu_probe.vhd" VHDL arma42 1 0 0 -02
+"E:/nima/arc pro4/arma4/arma42/src/tb_alu_all.vhd" VHDL arma42 1 0 0 -02
+. . 0 0 0

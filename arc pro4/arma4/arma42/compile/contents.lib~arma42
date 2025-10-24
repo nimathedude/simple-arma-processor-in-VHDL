@@ -1,0 +1,31 @@
+134
+~E 1 "../src/alu.vhd" 7 alu
+~A 1 "../src/alu.vhd" 19 rtl
+~E 1 "../src/control.vhd" 6 control
+~A 1 "../src/control.vhd" 26 rtl
+~E 1 "../src/cpu_top.vhd" 6 cpu_top
+~A 1 "../src/cpu_top.vhd" 21 structural
+~E 1 "../src/flags_reg.vhd" 6 flags_reg
+~A 1 "../src/flags_reg.vhd" 15 rtl
+~E 1 "../src/memory.vhd" 6 memory
+~A 1 "../src/memory.vhd" 15 rtl
+~E 1 "../src/pc.vhd" 6 pc
+~A 1 "../src/pc.vhd" 15 rtl
+~E 1 "../src/regfile8x8.vhd" 7 regfile8x8
+~A 1 "../src/regfile8x8.vhd" 20 rtl
+~E 1 "../src/tb_alu.vhd" 7 tb_alu
+~A 1 "../src/tb_alu.vhd" 9 sim
+~E 1 "../src/tb_alu_all.vhd" 7 tb_alu_all
+~A 1 "../src/tb_alu_all.vhd" 10 sim
+~E 1 "../src/tb_cpu.vhd" 7 tb_cpu
+~A 1 "../src/tb_cpu.vhd" 10 sim
+~E 1 "../src/tb_cpu_debug.vhd" 7 tb_cpu_debug
+~E 1 "../src/ tb_cpu_probe.vhd" 6 tb_cpu_probe
+~A 1 "../src/ tb_cpu_probe.vhd" 9 sim
+~E 1 "../src/tb_cpu_wave.vhd" 6 tb_cpu_wave
+~A 1 "../src/tb_cpu_wave.vhd" 9 sim
+~E 1 "../src/tb_cpu.vhd" 6 tb_cpu_waveform
+~E 1 "../src/tb_mem_pc.vhd" 6 tb_mem_pc
+~A 1 "../src/tb_mem_pc.vhd" 9 sim
+~E 1 "../src/tb_regfile.vhd" 7 tb_regfile
+~A 1 "../src/tb_regfile.vhd" 10 sim

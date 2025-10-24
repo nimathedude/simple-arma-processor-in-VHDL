@@ -1,0 +1,41 @@
+-------------------------------------------------------------------------------
+--
+-- Title      : List of design files displayed in Active-HDL Design Browser
+-- Active-HDL : 13.0.375.8320
+-- Workspace  : arma4
+-- Design     : arma42
+-- Author     : Novin-Pc
+-- Company    : gu
+-- Date       : 2025-08-26 11:46:11
+--
+-------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------
+File              | Comp. | File Status | Design Folder | File Path
+                  | Order |             |               |
+-------------------------------------------------------------------------------------------------------
+arma_pkg.vhd      |     1 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\arma_pkg.vhd
+regfile8x8.vhd    |     2 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\regfile8x8.vhd
+tb_regfile.vhd    |     3 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\tb_regfile.vhd
+tb_alu.vhd        |     4 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\tb_alu.vhd
+alu.vhd           |     5 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\alu.vhd
+tbreg.asdb        |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbreg.asdb
+tbreg.awc         |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbreg.awc
+tbalu.asdb        |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbalu.asdb
+tbalu.awc         |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbalu.awc
+tb_mem_pc.vhd     |     6 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\tb_mem_pc.vhd
+pc.vhd            |     7 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\pc.vhd
+memory.vhd        |     8 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\memory.vhd
+tbmempc.asdb      |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbmempc.asdb
+tbmempc.awc       |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbmempc.awc
+control.vhd       |     9 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\control.vhd
+cpu_top.vhd       |    10 | Warning     |               | E:\nima\arc pro4\arma4\arma42\src\cpu_top.vhd
+tb_cpu.vhd        |    11 | Modified    |               | E:\nima\arc pro4\arma4\arma42\src\tb_cpu.vhd
+tbcpu.asdb        |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbcpu.asdb
+tbcpu.awc         |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\tbcpu.awc
+ tb_cpu_probe.vhd |    12 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\ tb_cpu_probe.vhd
+untitled.asdb     |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\untitled.asdb
+untitled.awc      |       | Modified    |               | E:\nima\arcpro4\arma4\arma42\src\untitled.awc
+flags_reg.vhd     |    13 | Compiled    |               | E:\nima\arc pro4\arma4\arma42\src\flags_reg.vhd
+-------------------------------------------------------------------------------------------------------
+

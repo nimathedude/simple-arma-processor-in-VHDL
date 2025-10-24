@@ -1,0 +1,10 @@
+[CACHESIMPLE|Aldec.SymbolsCommands.7]
+Built-in symbols=0
+arma4=0
+arma42=0
+[General]
+CurrentVersion=103
+[CACHEDOC|Aldec.Project.Generic.7|.\arma4\arma4.adf|]
+Path=
+[Gui config]
+RunFor=100 ns
